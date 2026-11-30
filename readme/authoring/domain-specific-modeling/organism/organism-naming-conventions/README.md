@@ -146,7 +146,7 @@ Capitalization is applicable to the organism scientific name, e.g., Hepatitis B 
 
 The name of the associated disease does not require capitalization, e.g., hepatitis, buffalopox, cowpox, dengue, herpes, influenza, measles, orf, rabies, rubella, typhoid, smallpox, vesicular stomatitis, yellow fever.
 
-Non-taxonomic groupers, such as _human herpes simplex virus_ , _herpes simplex virus_ , _influenza virus_ , _human immunodeficiency virus_ , and _human papillomavirus_ are recorded with a case sensitivity indicator of _Entire term case insensitive_ (ci).
+Non-taxonomic groupers, such as _human herpes simplex virus_, _herpes simplex virus_, _influenza virus_, _human immunodeficiency virus_, and _human papillomavirus_ are recorded with a case sensitivity indicator of _Entire term case insensitive_ (ci).
 
 There are cases where the authoritative resources do not have an entry for the official name of an organism. For these concepts, the associated literature is referenced for naming and case sensitivity assignments.
 
@@ -179,78 +179,12 @@ Since the organism concept represents a class of organisms, it cannot also repre
 Addition of _X_ species as a description to genus _X_ is allowed and is done per request.
 {% endhint %}
 
-## Organism name changes
-
-Organism taxonomic names may change, often due to scientific advances. This may result in:
-
-* Finding an organism in a particular taxonomic group (e.g. Genus) that is unrelated, on a molecular basis, to other members of the group.
-* Reassessing the taxonomic group originally established, based on phenotypic characteristics.
-* Proposing to reassign the organism to a different existing or new taxonomic group.
-
-On a case by case basis, requests for name changes are based on the following use cases:
-
-* The name of an organism changes. This scenario is also applicable when an organism name changes on multiple occasions over time.
-  * Change the FSN for affected concepts, but not the concept ID, by creating a new FSN and description. Inactivate the old FSN with an inactivation value of _Outdated_.
-  * Retain the old name as a synonym.
-* A single species is reclassified as multiple species. This scenario is applicable if the change in classification happens at a single point in time and is reflected as such in the authoritative resources.
-  * Create the new concepts.
-  * Inactivate the original concept as _ambiguous._
-  * Set a _possibly equivalent to_ relationship between the old concept and the new concepts.
-* Multiple species are reclassified as one. This scenario is applicable if the change in classification happens at a single point in time and is reflected as such in the authoritative resources.
-  * Create a new concept.
-  * Inactivate the existing concepts as _outdated_ with _replaced by_ relationships to the new concept.
-
 ## Homotypic and heterotypic synonyms
 
-Homotypic synonyms (also referred to as objective or nomenclatural or obligate synonyms), sometimes indicated by a triple bar <img src="../../../../.gitbook/assets/image (100).png" alt="" data-size="line">, are based on the exact same type specimen. These synonyms are published in the scientific literature following the formal nomenclatural rules (that is, they are declared through a _nomenclatural_ _act_).
+Homotypic synonyms (also referred to as objective or nomenclatural or obligate synonyms), sometimes indicated by a triple bar <img src="../../../../../.gitbook/assets/image (100).png" alt="" data-size="line">, are based on the exact same type specimen. These synonyms are published in the scientific literature following the formal nomenclatural rules (that is, they are declared through a _nomenclatural_ _act_).
 
 Heterotypic synonyms (also referred to as subjective or taxonomic synonyms), sometimes indicated by “=“, are based on different type specimens. These synonyms rely on the opinions of taxonomists rather than on the formal nomenclatural rules.
 
 In SNOMED CT, homotypic synonyms can be added as descriptions on concepts as per primary references and the various International Codes of Nomenclature. Additional synonyms are expected to be referenced in current literature. Heterotypic synonyms can be added to aid search and analysis; they would only be considered for addition if requested and are supported by a primary resource, e.g. LPSN. They should not be added if adding them would generate confusion.
-
-## Resources for organism naming
-
-SNOMED International utilizes various resources when reviewing changes to the organism hierarchy. They include:
-
-### Bacteria
-
-* List of Prokaryotic names with Standing in Nomenclature (LPSN)
-* International Committee on Systematics of Prokaryotes (ICSP)
-* International Journal of Systematic and Evolutionary Microbiology
-* DSMZ-Prokaryotic Nomenclature Up-to-date
-
-### Fungi
-
-* MycoBank Database
-* Index Fungorum
-
-### Viruses
-
-* International Committee on Taxonomy of Viruses (ICTV)
-
-**Virus names vs Virus taxonomic designations:**
-
-To ensure alignment between SNOMED CT modeling and the current International Committee on Taxonomy of Viruses (ICTV) taxonomy, preserve historical nomenclature for discoverability, and prevent the inclusion of virus names in the International Release without sufficient taxonomic support, the following guidelines shall apply:
-
-* _Representation of current ICTV species:_ Each current ICTV species shall be represented by the corresponding SNOMED CT organism concept using the current ICTV binomial as both the Fully Specified Name (FSN) and Preferred Term (PT). Where a species has been renamed, its former ICTV species name shall be retained as an acceptable synonym on the current concept.
-* _Inclusion of current virus names:_ Virus names listed as active, non-abolished taxa in the current ICTV Taxonomy Browser may be added as acceptable synonyms in the SNOMED CT International Edition.
-* _Virus names not represented as current taxa:_ Virus names documented in the ICTV Report but not represented as active taxa in the current ICTV Taxonomy Browser shall not automatically be modeled as SNOMED CT subtypes. This approach reflects the ICTV's distinction between virus names and official taxonomic designations.
-* _Treatment of abolished taxa:_  Where the ICTV Taxonomy Browser identifies a historical taxon as abolished, its former name shall not be recreated as a subtype of the current species.  Any existing SNOMED CT concept representing the abolished taxon shall be inactivated and linked to the current species concept using the SAME AS association.
-* _Retention in national extensions:_ Individual virus names documented in the current ICTV Report but lacking a corresponding taxon in the current ICTV Taxonomy Browser may be retained in a national extension for traceability. Such names shall not be promoted to subtypes or synonyms in the SNOMED CT International Edition solely on the basis of their inclusion in the ICTV Report.
-
-### Parasites
-
-* Integrated Taxonomic Information System (ITIS)
-
-### Protozoa
-
-* National Center for Biotechnology Information (NCBI) Taxonomy. Although not an authoritative source, NCBI Taxonomy provides useful links to other sources; it is used by Unified Medical Language System (UMLS) as a QA source.
-
-### General
-
-* Catalogue of Life
-  * This is the result of cooperation between ITIS and Species 2000. Catalogue of Life may not be up to date for all areas. For bacteria, fungus, and virus, consult resources noted above as primary references.
-* International Code of Zoological Nomenclature (ICZN)
-* International Code of Nomenclature for algae, fungi, and plants (IAPT)
 
 <a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&#x26;entry.1767247133=SCT+Editorial+Guide&#x26;entry.670899847=Organism%20Naming%20Conventions" class="button primary">Provide Feedback</a>

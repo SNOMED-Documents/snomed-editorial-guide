@@ -76,7 +76,7 @@ When _vaccinia_ is describing a condition, _vaccinia_ is not capitalized.
   * 56978007 |Generalized vaccinia (disorder)|
 
 {% hint style="warning" %}
-For more information, see [Organism Naming Conventions](../domain-specific-modeling/organism/organism-naming-conventions.md).
+For more information, see [Organism Naming Conventions](../domain-specific-modeling/organism/organism-naming-conventions/).
 {% endhint %}
 
 ### Numeric values <a href="#numeric-values" id="numeric-values"></a>
