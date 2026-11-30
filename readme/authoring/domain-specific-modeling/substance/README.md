@@ -31,13 +31,13 @@ Scope of the |Substance| hierarchy in the International Release include substanc
 
 Decisions regarding requirements, applicable use cases, scope, terming, and modeling guidelines are made based on requests submitted by user community and in consultation with subject matter experts, associated Project Groups, and relevant credible references.
 
-Top level concepts in the hierarchy will primarily be grouper concepts for both the stated and inferred views.
+Top level concepts in the hierarchy are primarily grouper concepts for both the stated and inferred views.
 
-Concepts representing dispositions in the |Substance| hierarchy shall be sufficiently defined using proximal primitive modeling methodology unless explicitly noted as an exception in the editorial guidelines.
+Concepts representing dispositions in the |Substance| hierarchy are sufficiently defined using proximal primitive modeling methodology unless explicitly noted as an exception in the editorial guidelines.
 
 ## Out of scope
 
-Concepts describing the following are out of scope for the Substance hierarchy.
+Concepts describing the following are out of scope for the Substance hierarchy:
 
 ### Dose form or Route of administration
 
