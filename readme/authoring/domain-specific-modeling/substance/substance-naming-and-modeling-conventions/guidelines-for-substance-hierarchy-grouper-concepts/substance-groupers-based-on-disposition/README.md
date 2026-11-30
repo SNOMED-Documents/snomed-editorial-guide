@@ -32,7 +32,6 @@ _Note: This section applies to concepts representing a single disposition. It do
 See also:
 
 * [Substance; Supporting hierarchy - Disposition](https://docs.snomed.org/snomed-ct-specifications/snomed-ct-editorial-guide/readme/authoring/domain-specific-modeling/substance/supporting-hierarchy-disposition)
-* [Substance Groupers Based on Disposition](https://docs.snomed.org/snomed-ct-specifications/snomed-ct-editorial-guide/readme/authoring/domain-specific-modeling/substance/substance-naming-and-modeling-conventions/guidelines-for-substance-hierarchy-grouper-concepts/substance-groupers-based-on-disposition)
 
 ## Modeling
 
