@@ -21,7 +21,7 @@ layout:
     visible: true
 ---
 
-# Organism Naming Conventions
+# Organism General Naming Guidance
 
 ## Fully Specified Name
 
@@ -120,29 +120,6 @@ The preferred term usually does not include the taxonomic rank designation excep
       1. Example Gorilla gorilla → PT: Gorilla gorilla - gorilla (Gorilla is the scientific name for Genus Gorilla)
 {% endhint %}
 
-## Organism class variants
-
-The description of organism classes that are subspecies subtypes and variants may include terms such as serogroup, serotype, biotype, variant, biovar, serovar, and pathovar.
-
-* For example,
-  * 698206009 | Brucella suis biovar 4 (organism)|
-
-_Serovar_ and _serotype_ are generally synonymous, with a preference for _serovar_ in the FSN and PT unless there is an authoritative source for the organism that uses _serotype_.
-
-{% hint style="info" %}
-These guidelines should be applied to new content. Existing content may not be in compliance with this guidance; the process of correcting existing content will be carried out as time and resources permit.
-{% endhint %}
-
-The subspecies types and variants should be included in the FSN, PT and other descriptions as per terming in authoritative resource where one exists (example: see sub-sections for Salmonella serotype nomenclature as well as Streptococcus pneumoniae below). In the absence of such resources, associated scientific literature is consulted for the most common and accurate representation. Inclusion of the subspecies types and variants accurately is to avoid ambiguity when the same number or letter is used to refer to different organism variants.
-
-* For example,
-  * Without mentioning the specific variant (serogroup vs. serotype) and the nomenclature system (Danish vs. American), "Streptococcus pneumoniae 48" can refer to the following:
-    * Streptococcus pneumoniae Danish serotype 48 (which is equvalent to Streptococcus pneumoniae American serotype 82)
-    * Streptococcus pneumoniae American serotype 48 (which is equivalent to Streptococcus pneumoniae Danish serotype 7B)
-    * Streptococcus pneumoniae serogroup 48
-
-Abbreviations (var, var., sv, sv., bv, bv., pv, pv.) must not be used in the FSN.
-
 ## Capitalization of organism names
 
 Official scientific names for organisms should be capitalized. The designation of rank does not require capitalization. This guideline is applicable to the organism current name as well as older names and synonyms.
@@ -186,86 +163,6 @@ If the common name includes any proper nouns, or parts of proper nouns, they nee
 * For example,
   * 598003 |Vespa crabro (organism)| has the preferred /common name of _European hornet_ with the case sensitivity indicator of _Entire term case sensitive_ (CS).
 
-## Salmonella serovar nomenclature
-
-### Salmonella serovars with a name
-
-Many Salmonella serovars bear a name. These salmonella serovars have a quadrinomial format of Genus species subspecies Serovar where the serovar name is capitalized.
-
-* For example,
-  * A synonym for 114683003 | Salmonella Doel (organism) | is Salmonella enterica subsp. enterica ser. Doel
-
-Additional descriptions, without the species and subspecies names, are in common usage for Salmonella serovars. The antigenic formula is often included in a description as well.
-
-* For example,
-  * 656008 | Salmonella Os (organism) |
-  * Salmonella 9,12<span data-gb-custom-inline data-tag="emoji" data-code="1f170">:a:</span>1,6
-
-In SNOMED CT, the serovar name in the description should be capitalized.
-
-{% hint style="info" %}
-**Salmonella Serovars**
-
-Salmonella serovars, without the species and subspecies names, should not be confused with binomial species names of other organisms.
-{% endhint %}
-
-### Salmonella serovars without a name
-
-Salmonella serovars that do not have a name are represented by their antigenic formula in the FSN.
-
-* For example,
-  * 6793003 |Salmonella II 6,8:z29:1,5 (organism)|
-  * 1406835004 |Salmonella enterica subspecies enterica serovar 6,8:i:- (organism)|
-
-## Streptococcus pneumoniae
-
-Streptococcus pneumoniae is a human pathogen whose virulence is based on its protective polysaccharide capsule. Study of the polysaccharide capsule has identified multiple serogroups and serotypes. Serotypes are defined by the chemical structure and immunologic properties of their polysaccharide; each serogroup contains one or more serotypes that elicit the same antibody response.
-
-There are two serotype naming systems, one in the U.S. and one in Denmark. The Danish system is nearly universally accepted and preferred. For details, please refer to See Geno K A, Gilbert G L, Song J Y, Skovsted I C, Klugman K P, Jones C, Konradsen H B, Nahm M H. Pneumococcal capsules and their types: past, present, and future. Clinical Microbiology Reviews 2015; 28(3):871-899. \[[PMID: 26085553](https://www.ncbi.nlm.nih.gov/pubmed/26085553)]).
-
-FSN and preferred term (PT) descriptions should follow the Danish naming system. When an American synonym exists, it should be added. A synonym (SYN) that matches the FSN, but does not contain the naming system can also be added.
-
-* For example,
-  * 698149000 |Streptococcus pneumoniae serotype 48 (organism)| is as follows:
-    * FSN: Streptococcus pneumoniae Danish serotype 48 (organism)
-    * PT: Streptococcus pneumoniae Danish serotype 48
-    * SYN: Streptococcus pneumoniae American serotype 82
-    * SYN: Streptococcus pneumoniae serotype 48
-
-The guidelines for creating new concepts containing Streptococcus pneumoniae serotypes also apply to concepts in other SNOMED CT hierarchies, such as substances and procedures.
-
-* For example,
-  * 120683007 |Streptococcus pneumoniae serotype 7F antibody (substance)| is as follows:
-    * FSN: Antibody to Streptococcus pneumoniae Danish serotype 7F (substance)
-    * PT: Streptococcus pneumoniae Danish serotype 7F Ab
-    * SYN: Antibody to Streptococcus pneumoniae Danish serotype 7F
-    * SYN: Anti-Streptococcus pneumoniae Danish serotype 7F antibody
-    * SYN: Streptococcus pneumoniae Danish serotype 7F antibody
-    * SYN: Antibody to Streptococcus pneumoniae American serotype 51
-
-## Influenza virus nomenclature
-
-Follow the latest names for genus and species according to the taxonomy authority. Although the genus and species names for influenza viruses are similar, they each follow a distinct pattern, which should be used in SNOMED CT. Also, the taxonomic name of the virus should always be capitalized.
-
-For species, the word _virus_ is included as a separate word and follows the letter designation.
-
-* For example,
-  * 407482004 | Influenza C virus (organism)|
-  * 710661004 | Immunoglobulin M antibody to Influenza B virus (substance)|
-  * 10674911000119108 | Otitis media caused by Influenza A virus (disorder)|
-
-For genus, _virus_ is included in the genus name and is not a separate word.
-
-* For example,
-  * 407481006 | Genus Gammainfluenzavirus (organism)|
-  * 407477006 | Genus Alphainfluenzavirus (organism)|
-
-The disorder _influenza_ need not be capitalized.
-
-* For example,
-  * 408687004 | Healthcare associated influenza disease (disorder)|
-  * 230188005 | Post-influenza encephalitis (disorder)|
-
 ## US/GB spelling variants for taxonomic concepts
 
 Taxonomic resources (e.g. Integrated Taxonomic Information System or ITIS, List of Prokaryotic names with Standing in Nomenclature or LPSN) use the official scientific name for organisms. Similarly, in SNOMED CT, the official scientific name should be used in FSNs and PTs. **For descriptions representing common names, if the spelling in a country or region is different, the preferred spelling should be added in the language RefSet extension as a synonym.**
@@ -282,9 +179,9 @@ Since the organism concept represents a class of organisms, it cannot also repre
 Addition of _X_ species as a description to genus _X_ is allowed and is done per request.
 {% endhint %}
 
-## Microorganism name changes
+## Organism name changes
 
-Microorganism taxonomic names may change, often due to scientific advances. This may result in:
+Organism taxonomic names may change, often due to scientific advances. This may result in:
 
 * Finding an organism in a particular taxonomic group (e.g. Genus) that is unrelated, on a molecular basis, to other members of the group.
 * Reassessing the taxonomic group originally established, based on phenotypic characteristics.
@@ -303,70 +200,6 @@ On a case by case basis, requests for name changes are based on the following us
   * Create a new concept.
   * Inactivate the existing concepts as _outdated_ with _replaced by_ relationships to the new concept.
 
-## Organism life stages
-
-Concepts in the organism hierarchy represent _fully realized_ organisms. An organism's _life cycle stage_ is a characteristic of a given taxon. It represents different stages of life e.g. egg, larva, and adult.
-
-Organism stages themselves are characteristics common to members of a given taxon.
-
-SNOMED CT allows for the representation of an organism in a specific life cycle stage.
-
-* For example,
-  * 337915000 |Homo sapiens (organism)| are organisms. Homo sapiens include humans, in general, as well as children.
-  * Childhood is a _life cycle stage_, however it is not an organism.
-
-Similarly,
-
-* An egg of a particular nematode, e.g., 42625000 |Strongyloides stercoralis (organism)| is an organism. It is alive and can pass through other stages appropriate to its species.\
-  However, the _egg stage_ of Strongyloides stercoralis is not an organism. Many diagnostic test results, identify organisms ‘participating’ in particular life cycle stages.
-
-For example, the results of a 83033005 |Fecal analysis (procedure)| may identify the presence of 609326000 |Larva of Strongyloides stercoralis (organism)| and 699572004 |Egg of Strongyloides stercoralis (organism) |.
-
-{% hint style="info" %}
-**Organism concepts**
-
-Concepts in the organism hierarchy should not represent organism _structures_ (e.g., fungal hyphae). In addition, the word "_stage"_ should be excluded from concepts representing life cycle of an organism (e.g. larval **stage** of a nematode parasite). This does not preclude representations of organisms ‘participating’ in a specific stage of life e.g., 609061000 |Larva of genus Ascaris (organism)|.
-{% endhint %}
-
-### Naming patterns
-
-FSN pattern: (Life cycle stage) of (Taxon including rank, if required) (organism)
-
-* For example,
-  * 609043009 | Adult of phylum Nemata (organism)|
-  * 699572004 | Egg of Strongyloides stercoralis (organism)|
-
-The name of the rank is included with the first letter lower case, except at the species and subspecies levels, where the Linnaean binomial and trinomial are specified.
-
-PT pattern: (Taxon including rank, if required) (life cycle stage)
-
-* For example,
-  * Phylum Nemata adult
-  * Strongyloides stercoralis egg
-
-#### Cestode larvae
-
-A number of _cestode larvae_ have historically been referred to using Linnaean binomial names that are completely different from corresponding adult (or egg) names.
-
-* For example,
-  * 47399003 | Larva of Taenia saginata (organism) |, a human tapeworm, is usually called Cysticercus bovis.
-
-PT pattern: Linnaean binomial of larva OR (Taxon including rank if required) (life cycle stage)
-
-*   For example,
-
-    * Cysticercus bovis
-    * Cysticercus cellulosae
-    * Class Cestoda larva
-
-    Although rare, a subtype of cestode larva may appear to be a Linnaean trinomial name. This, then, is the PT:
-
-    * Diphyllobothrium latum sparganum
-
-#### Other acceptable synonyms
-
-Some organisms and stages are referred to in an _adjectival_ form (e.g., Ascarid egg) or by common name (e.g., adult nematode). When used (especially when described as part of a request), these terms may be included as additional synonyms.
-
 ## Homotypic and heterotypic synonyms
 
 Homotypic synonyms (also referred to as objective or nomenclatural or obligate synonyms), sometimes indicated by a triple bar <img src="../../../../.gitbook/assets/image (100).png" alt="" data-size="line">, are based on the exact same type specimen. These synonyms are published in the scientific literature following the formal nomenclatural rules (that is, they are declared through a _nomenclatural_ _act_).
@@ -374,19 +207,6 @@ Homotypic synonyms (also referred to as objective or nomenclatural or obligate s
 Heterotypic synonyms (also referred to as subjective or taxonomic synonyms), sometimes indicated by “=“, are based on different type specimens. These synonyms rely on the opinions of taxonomists rather than on the formal nomenclatural rules.
 
 In SNOMED CT, homotypic synonyms can be added as descriptions on concepts as per primary references and the various International Codes of Nomenclature. Additional synonyms are expected to be referenced in current literature. Heterotypic synonyms can be added to aid search and analysis; they would only be considered for addition if requested and are supported by a primary resource, e.g. LPSN. They should not be added if adding them would generate confusion.
-
-## Dual nomenclature of pleomorphic fungi
-
-According to the _International Code of Nomenclature for algae, fungi, and plants_ (IAPT), as of 1 January 2013, the historical system of permitting separate names for anamorphs and telemorphs of fungi with a pleomorphic lifecycle was ended, and one fungus can only have one name. All legitimate names proposed for a species, regardless of what stage they are typified by, can serve as the correct name for that species. It has been recognized that there could be many names that might merit formal retention or rejection, and the problem of choosing one name among many remains to be examined for many species. Therefore, latest updates in the credible resources and/or scientific articles should be consulted for the most current name.
-
-## O Rough bacteria
-
-There is currently no standard approach in authoritative sources for naming rough bacterial strains. Multiple representations of _rough_ organisms exist in the literature; however, in the absence of a formal standard, SNOMED International has adopted the notation “O rough” for the fully specified name and preferred term of new content.
-
-* For example,
-  * 720764004 | _Yersinia enterocolitica_ serogroup O rough (organism)
-
-Alternative representations, such as _O-rough_, _rough_, or _Orough_, may be included as synonyms when use case requires.
 
 ## Resources for organism naming
 
@@ -428,7 +248,7 @@ To ensure alignment between SNOMED CT modeling and the current International Com
 
 ### General
 
-* Catalogue of Life.
+* Catalogue of Life
   * This is the result of cooperation between ITIS and Species 2000. Catalogue of Life may not be up to date for all areas. For bacteria, fungus, and virus, consult resources noted above as primary references.
 * International Code of Zoological Nomenclature (ICZN)
 * International Code of Nomenclature for algae, fungi, and plants (IAPT)
