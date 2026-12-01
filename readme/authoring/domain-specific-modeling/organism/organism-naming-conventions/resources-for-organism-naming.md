@@ -1,3 +1,8 @@
+---
+layout:
+  metadata:
+    visible: false
+---
 # Resources for organism naming
 
 SNOMED International utilizes various resources when reviewing changes to the organism hierarchy. They include:
