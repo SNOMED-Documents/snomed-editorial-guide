@@ -71,6 +71,6 @@ Some requests are for extracts of which the genus is too broad, while the requir
 Though an extract is derived from a substance, it is not a type of that substance.
 
 * For example,
-* |Ginkgo biloba extract (substance)| would not have a parent of |Ginkgo biloba (substance)|.
+  * |Ginkgo biloba extract (substance)| would not have a parent of |Ginkgo biloba (substance)|.
 
 <figure><img src="../../../../../../.gitbook/assets/gingko extract example.png" alt=""><figcaption></figcaption></figure>
