@@ -1,3 +1,8 @@
+---
+layout:
+  metadata:
+    visible: false
+---
 # Organism name changes
 
 Organism taxonomic names may change, often due to scientific advances. This may result in:
