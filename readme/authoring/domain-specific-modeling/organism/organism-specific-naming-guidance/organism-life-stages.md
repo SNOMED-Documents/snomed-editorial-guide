@@ -1,3 +1,8 @@
+---
+layout:
+  metadata:
+    visible: false
+---
 # Organism life stages
 
 Concepts in the organism hierarchy represent _fully realized_ organisms. An organism's _life cycle stage_ is a characteristic of a given taxon. It represents different stages of life e.g. egg, larva, and adult.
