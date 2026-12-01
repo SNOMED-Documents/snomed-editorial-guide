@@ -1,3 +1,8 @@
+---
+layout:
+  metadata:
+    visible: false
+---
 # Organism class variants
 
 The description of organism classes that are subspecies subtypes and variants may include terms such as serogroup, serotype, biotype, variant, biovar, serovar, and pathovar.
