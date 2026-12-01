@@ -1,3 +1,8 @@
+---
+layout:
+  metadata:
+    visible: false
+---
 # Salmonella serovar nomenclature
 
 #### Salmonella serovars with a name <a href="#salmonella-serovars-with-a-name" id="salmonella-serovars-with-a-name"></a>
