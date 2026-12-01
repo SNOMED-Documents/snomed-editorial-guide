@@ -1,3 +1,8 @@
+---
+layout:
+  metadata:
+    visible: false
+---
 # O Rough bacteria
 
 There is currently no standard approach in authoritative sources for naming rough bacterial strains. Multiple representations of _rough_ organisms exist in the literature; however, in the absence of a formal standard, SNOMED International has adopted the notation “O rough” for the fully specified name and preferred term of new content.
