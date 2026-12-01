@@ -1,3 +1,8 @@
+---
+layout:
+  metadata:
+    visible: false
+---
 # Vaccine needed
 
 The need for a vaccination is represented as a _situation with explicit context_, not as a clinical finding. New requests are created as subtypes of 122541000119104 |Vaccination needed (situation)| and modeled as follows:
