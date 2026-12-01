@@ -1,3 +1,8 @@
+---
+layout:
+  metadata:
+    visible: false
+---
 # Streptococcus pneumoniae
 
 Streptococcus pneumoniae is a human pathogen whose virulence is based on its protective polysaccharide capsule. Study of the polysaccharide capsule has identified multiple serogroups and serotypes. Serotypes are defined by the chemical structure and immunologic properties of their polysaccharide; each serogroup contains one or more serotypes that elicit the same antibody response.
