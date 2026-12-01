@@ -28,12 +28,12 @@ layout:
 Many Salmonella serovars bear a name. These salmonella serovars have a quadrinomial format of Genus species subspecies Serovar where the serovar name is capitalized.
 
 * For example,
-  * A synonym for 114683003 | Salmonella Doel (organism) | is Salmonella enterica subsp. enterica ser. Doel
+  * A synonym for 114683003 |Salmonella Doel (organism)| is Salmonella enterica subsp. enterica ser. Doel
 
 Additional descriptions, without the species and subspecies names, are in common usage for Salmonella serovars. The antigenic formula is often included in a description as well.
 
 * For example,
-  * 656008 | Salmonella Os (organism) |
+  * 656008 |Salmonella Os (organism)|
   * Salmonella 9,12:a:1,6
 
 In SNOMED CT, the serovar name in the description should be capitalized.
