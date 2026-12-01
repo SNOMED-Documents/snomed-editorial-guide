@@ -1,8 +1,26 @@
 ---
 layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
   metadata:
     visible: false
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: false
 ---
+
 # Salmonella serovar nomenclature
 
 #### Salmonella serovars with a name <a href="#salmonella-serovars-with-a-name" id="salmonella-serovars-with-a-name"></a>
@@ -16,7 +34,7 @@ Additional descriptions, without the species and subspecies names, are in common
 
 * For example,
   * 656008 | Salmonella Os (organism) |
-  * Salmonella 9,12🅰️1,6
+  * Salmonella 9,12:a:1,6
 
 In SNOMED CT, the serovar name in the description should be capitalized.
 
