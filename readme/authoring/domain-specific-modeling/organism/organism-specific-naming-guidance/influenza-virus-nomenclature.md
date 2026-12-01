@@ -1,3 +1,8 @@
+---
+layout:
+  metadata:
+    visible: false
+---
 # Influenza virus nomenclature
 
 Follow the latest names for genus and species according to the taxonomy authority. Although the genus and species names for influenza viruses are similar, they each follow a distinct pattern, which should be used in SNOMED CT. Also, the taxonomic name of the virus should always be capitalized.
