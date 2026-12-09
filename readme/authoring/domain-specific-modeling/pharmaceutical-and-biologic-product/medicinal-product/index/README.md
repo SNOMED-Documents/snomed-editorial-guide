@@ -130,19 +130,23 @@ Expression of product strength in metric units is preferred.
 
 To avoid semantically equivalent concepts, product strength for metric units are normalized as follows:
 
-* Use milligram if value is <1000; if _>_ 1000, convert to gram.
-* Use microgram if value is <1000; if _>_ 1000, convert to milligram.
-* Use nanogram if value is <1000; if _>_ 1000, convert to microgram.
-* Use picogram if value is <1000; if _>_ 1000, convert to nanogram.
+* Use milligram if value is <1000; if _>_&#x31;000, convert to gram.
+* Use microgram if value is <1000; if _>_&#x31;000, convert to milligram.
+* Use nanogram if value is <1000; if _>_&#x31;000, convert to microgram.
+* Use picogram if value is <1000; if _>_&#x31;000, convert to nanogram.
 
-Similarly, if a unit is less than one, convert to a smaller unit. gram → milligram → microgram → nanogram → picogram
+```
+gram → milligram → microgram → nanogram → picogram
+```
+
+Similarly, if a unit is less than one, convert to a smaller unit.  In other words, scale down when the value <1; scale up when value is >>1000.&#x20;
 
 * For example,
   * If the value is less than one gram, convert value to milligrams.
 
 To avoid semantically equivalent concepts, product strength for units are normalized as follows:
 
-* Use million unit if value is _>_ 1000000 unit
+* Use million unit if value is _>_&#x31;000000 unit
 
 The following units are not allowed unless specifically noted as an exception:
 
