@@ -107,4 +107,8 @@ Stated view of 411973001 |Bovine thrombin (substance)|
 
 <figure><img src="https://github.com/SNOMED-Documents/snomed-editorial-guide/blob/main/authoring/substance/images/174691625.png" alt=""><figcaption></figcaption></figure>
 
+{% hint style="success" %}
+For plant origin, see [Substance from plant](https://app.gitbook.com/o/h8Z6qGxuQrzM9vbx5bPT/sites/site_q3In2/s/uoSxuN6wQMDYcvuq2wNX/~/edit/~/changes/804/readme/authoring/domain-specific-modeling/substance/substance-naming-and-modeling-conventions/guidelines-for-specific-substance-types/substance-from-plant)&#x20;
+{% endhint %}
+
 <a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&#x26;entry.1767247133=SCT+Editorial+Guide&#x26;entry.670899847=Substances%20specifying%20a%20source%20or%20origin" class="button primary">Provide Feedback</a>
