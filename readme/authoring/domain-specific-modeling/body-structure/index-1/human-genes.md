@@ -55,7 +55,7 @@ Human genes are modeled with the following two IS A relationships:
 
 #### Attribution
 
-Each concept must include an attribution to the HGNC URI of the gene symbol report, stored as an attribution annotation.
+Each concept must include an attribution to the HGNC URI of the gene symbol report, stored as an attribution annotation.  The attribution for genes are formatted as HGNC: [identifiers.org/HGNC:ID](http://identifiers.org/HGNC:ID).
 
 **Example 1:** Elastin gene
 
@@ -69,4 +69,4 @@ Each concept must include an attribution to the HGNC URI of the gene symbol repo
 
 ### Previous symbols and alias symbols
 
-Previous symbols and alias symbols are added to gene concepts, followed by the word _gene_, where they are unique to a specific approved gene name. Where the same previous or alias symbols appear on multiple genes, they are to be omitted.
+Previous symbols and alias symbols are added to gene concepts, followed by the word _gene_, where they are unique to a specific approved gene name. Where the same previous or alias symbols appear on multiple genes, omit them.
