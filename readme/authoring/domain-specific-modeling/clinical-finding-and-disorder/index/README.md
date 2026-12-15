@@ -107,7 +107,7 @@ The vast majority of existing X without Y concepts originated from ICD-9 with th
 Addition of new X without Y concepts may only be made under the following conditions:
 
 * The request for new content must be accompanied by a rationale as to the difference between "X disorder without Y disorder" and "X disorder"
-* Approval of addition by the Chief Terminologist
+* Content Team approval
 
 For the most part, existing _X without Y_ concepts will be inactivated as AMBIGUOUS with a historical MAY BE relationship to "X disorder". Exceptions to inactivation will be made on a case-by-case basis.
 
