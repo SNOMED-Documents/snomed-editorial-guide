@@ -27,7 +27,7 @@ layout:
 
 736471007 |State of matter (state of matter)| represents a physical state of matter.
 
-|State of matter (state of matter)| is a descendant of 362981000 |Qualifier value (qualifier value) that supports fully defining concepts in the 736542009 |Pharmaceutical dose form (dose form)| hierarchy. |State of matter (state of matter)| is used to model concepts in the 736478001 |Basic dose form (basic dose form)| hierarchy; they are not used to model the 736542009 |Pharmaceutical dose form (dose form)| or 763158003 |Medicinal product (product)| hierarchies.
+|State of matter (state of matter)| is a descendant of 362981000 |Qualifier value (qualifier value) that supports fully defining concepts in the 736542009 |Pharmaceutical dose form (dose form)| hierarchy.  |State of matter (state of matter)| is used to model concepts in the 736478001 |Basic dose form (basic dose form)| hierarchy; they are not used to model the 736542009 |Pharmaceutical dose form (dose form)| or 763158003 |Medicinal product (product)| hierarchies.
 
 ## Naming
 
@@ -59,7 +59,7 @@ For example,
 
 ### Synonym
 
-Synonyms are not allowed unless explicitly identified as an exception in the Editorial Guidelines.
+Synonyms are not allowed unless explicitly identified as an exception in the Editorial Guide.
 
 ### Text Definitions
 

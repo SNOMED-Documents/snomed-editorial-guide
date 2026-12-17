@@ -63,7 +63,7 @@ For example,
 
 ### Synonym
 
-Synonyms are not allowed unless explicitly identified as an exception in the Editorial Guidelines.
+Synonyms are not allowed unless explicitly identified as an exception in the Editorial Guide.
 
 ### Text Definitions
 

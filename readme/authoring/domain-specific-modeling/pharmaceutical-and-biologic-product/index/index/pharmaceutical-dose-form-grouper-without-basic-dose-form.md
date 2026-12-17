@@ -31,6 +31,8 @@ Pharmaceutical dose form grouper concepts that do not include a basic dose form 
 
 ### FSN
 
+#### Spray
+
 For concepts with `736472000 |Has dose form administration method (attribute)| = 738996007 |Spray (administration method)|`, use the following pattern for the FSN; align naming and case sensitivity with the FSN for the concept that is selected as the attribute value. For multiple intended sites, the intended sites must be in alphabetical order and separated by the word “and”.
 
 Template:
@@ -45,6 +47,8 @@ For example,
 
 ***
 
+#### Drops
+
 For concepts representing drops with 736472000 |Has dose form administration method (attribute)| = 738994005 |Instill (administration method)|, use the following pattern for the FSN; align naming and case sensitivity with the FSN for the concept that is selected as the attribute value. For multiple intended sites, the intended sites must be in alphabetical order and separated by the word “and”.
 
 Template:
@@ -58,6 +62,8 @@ For example,
 
 ***
 
+#### Drug delivery systems
+
 For concepts representing drug delivery systems, use the following pattern for the FSN; align naming and case sensitivity with the FSN for the concept that is selected as the attribute value. For multiple intended sites, the intended sites must be in alphabetical order and separated by the word “and”.
 
 Template:
@@ -70,6 +76,8 @@ For example,
 * Prolonged-release transdermal drug delivery system (dose form)
 
 ### Preferred Term
+
+#### Spray
 
 For concepts with `736472000 |Has dose form administration method (attribute)| = 738996007 |Spray (administration method)|`, use the following pattern for the PT; align naming and case sensitivity with the PT for the concept that is selected as the attribute value. For multiple intended sites, the intended sites must be in alphabetical order and separated by the word “and”. Exclude \<Dose form release characteristic> when = 736849007 |Conventional release (release characteristic)|.
 
@@ -85,6 +93,8 @@ For example,
 
 ***
 
+#### Drops
+
 For concepts representing drops with `736472000 |Has dose form administration method (attribute)| = 738994005 |Instill (administration method)|`, use the following pattern for the PT; align naming and case sensitivity with the PT for the concept that is selected as the attribute value. For multiple intended sites, the intended sites must be in alphabetical order and separated by the word “and”. Exclude \<Dose form release characteristic> when = 736849007 |Conventional release (release characteristic)|.
 
 Template:
@@ -97,6 +107,8 @@ For example,
 * Prolonged-release eye drops
 
 ***
+
+#### Drug delivery systems
 
 For concepts representing drug delivery systems, use the following pattern for the PT; align naming and case sensitivity with the PT for the concept that is selected as the attribute value. For multiple intended sites, the intended sites must be in alphabetical order and separated by the word “and”. Exclude \<Dose form release characteristic> when = 736849007 |Conventional release (release characteristic)|.
 
@@ -111,7 +123,7 @@ For example,
 
 ### Synonym
 
-A synonym matching the FSN is required; additional synonyms are not allowed unless explicitly identified as an exception in the Editorial Guidelines.
+A synonym matching the FSN is required; additional synonyms are not allowed unless explicitly identified as an exception in the Editorial Guide.
 
 Exceptions:
 
@@ -125,12 +137,12 @@ Optional
 
 Grouper concepts concepts that do not include a basic dose form shall be modeled using the proximal primitive modeling pattern.
 
-| **Semantic tag**                                                              | (dose form)                                                                                                                                                      |
-| ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Definition status**                                                         | <p>Defined</p><p><strong>Exception</strong>:</p><ul><li>Grouper concepts representing drug delivery systems will have a definition status of Primitive</li></ul> |
-| <p><strong>Attribute:</strong></p><p>Has dose form release characteristic</p> | **Range**: `<< 736480007`                                                                                                                                        |
-| <p><strong>Attribute:</strong></p><p>Has dose form intended site</p>          | **Range**: `<< 736479009`                                                                                                                                        |
-| <p><strong>Attribute:</strong></p><p>Has dose form administration method</p>  | **Range**: `<< 736665006`                                                                                                                                        |
+| **Semantic tag**                                                              | (dose form)                                                                                                                                                           |
+| ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Definition status**                                                         | <p>Defined</p><p>     <strong>Exception</strong>:</p><ul><li>Grouper concepts representing drug delivery systems will have a definition status of Primitive</li></ul> |
+| <p><strong>Attribute:</strong></p><p>Has dose form release characteristic</p> | **Range**: `<< 736480007`                                                                                                                                             |
+| <p><strong>Attribute:</strong></p><p>Has dose form intended site</p>          | **Range**: `<< 736479009`                                                                                                                                             |
+| <p><strong>Attribute:</strong></p><p>Has dose form administration method</p>  | **Range**: `<< 736665006`                                                                                                                                             |
 
 ## Exemplars
 

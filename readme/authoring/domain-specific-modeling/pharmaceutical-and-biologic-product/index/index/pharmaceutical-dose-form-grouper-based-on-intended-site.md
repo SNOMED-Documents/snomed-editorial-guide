@@ -27,7 +27,7 @@ layout:
 
 Pharmaceutical dose form grouper concepts based on intended site of use for the dose form that are deemed to be clinically useful, or which provide a helpful organizing grouper, and that can be sufficiently defined, may be included in the 736542009 |Pharmaceutical dose form (dose form)| hierarchy.
 
-These concepts are used in modeling (medicinal product form) concepts in the International Release; they are not allowed to model (clinical drug) concepts in the International Release.
+These grouper concepts are used in modeling (medicinal product form) concepts in the International Release; they are not used to model (clinical drug) concepts in the International Release.
 
 ## Naming
 
@@ -67,7 +67,7 @@ For example,
 
 ### Synonym
 
-Synonyms are not allowed unless explicitly identified as an exception in the Editorial Guidelines.
+Synonyms are not allowed unless explicitly identified as an exception in the Editorial Guide.
 
 ### Text Definition
 
