@@ -27,7 +27,7 @@ layout:
 
 A Clinical Drug concept has a _pharmaceutical dose form_, which is the physical manifestation of a medicinal product that contains the active and inactive ingredient substance(s) intended for administration for the patient.
 
-The **Clinical Drug concept in the international release is defined by its&#x20;**_**manufactured**_**&#x20;dose form**, which is the dose form as the item is presented by the manufacturer into the supply chain. This may be the same as the _administrable_ dose form, which is the dose form that can be given to the patient after any necessary transformation (such as dissolution or dispersion) has taken place, or it may be different.
+The **Clinical Drug concept in the International Release is defined by its&#x20;**_**manufactured**_**&#x20;dose form**, which is the dose form as the item is presented by the manufacturer into the supply chain. This may be the same as the _administrable_ dose form, which is the dose form that can be given to the patient after any necessary transformation (such as dissolution or dispersion) has taken place, or it may be different.
 
 Examples of the relationship between manufactured and administrable dose forms and transformation are given below. Both manufactured dose forms and administrable dose forms are types of pharmaceutical dose form.
 
@@ -56,9 +56,9 @@ Concepts in the 736542009 |Pharmaceutical dose form (dose form)| hierarchy:
 ## Out of Scope
 
 * Concepts representing combined pharmaceutical dose forms
-  * Single concepts describing the multiple dose forms found in kit products such as cream and pessary
-  * Two pharmaceutical dose forms put together like powder and solvent for solution for injection
-* Concepts in pattern "x for y for z" (e.g. _Powder for concentrate for dispersion for infusion_)
+  * Single concepts describing the multiple dose forms found in kit products, such as _cream and pessary_
+  * Two pharmaceutical dose forms put together, like _powder and solvent for solution for injection_
+* Concepts in pattern "x for y for z", e.g., _Powder for concentrate for dispersion for infusion_
 * Concepts representing proprietary dose forms
 
 {% hint style="info" %}
@@ -70,7 +70,7 @@ Concepts that are not allowed to be used in modeling Medicinal product concepts 
 
 ## Overview
 
-The 736542009 |Pharmaceutical dose form (dose form)| hierarchy is comprised of the types of concepts as shown in the table below. Detailed editorial guidelines for each distinct concept type, including required attributes and naming guidelines, are found in the sections that follow.
+The 736542009 |Pharmaceutical dose form (dose form)| hierarchy is comprised of the types of concepts as shown in the table below.  Detailed editorial guidelines for each distinct concept type, are found in the sections that follow.
 
 <table><thead><tr><th width="272.76953125">Concept type</th><th>Examples</th></tr></thead><tbody><tr><td><strong>Grouper based on intended site</strong></td><td><ul><li>740596000 |Cutaneous dose form (dose form)|</li><li>385268001 |Oral dose form (dose form)|</li></ul></td></tr><tr><td><strong>Grouper concept without basic dose form</strong></td><td><ul><li>385105007 |Conventional release cutaneous spray (dose form)|</li><li>385136004 |Conventional release ear drops (dose form)|</li></ul></td></tr><tr><td><strong>Pharmaceutical dose form</strong></td><td><ul><li>385151008 |Conventional release nasal ointment (dose form)|</li><li>421026006 |Conventional release oral tablet (dose form)|</li><li>385053008 |Prolonged-release oral capsule (dose form)|</li></ul></td></tr></tbody></table>
 
@@ -96,9 +96,9 @@ The following definitions explain the differences between dose form intended sit
 
 ## Multiple intended sites and administration methods
 
-Pharmaceutical dose forms with two or more intended sites will use 'and' in their terming and include all intended sites in the model. Representing combinations of intended sites as a conjunction ('and' in the description) will facilitate searching by end users. The concepts are logically modeled as conjunction.
+Pharmaceutical dose forms with two or more intended sites will use _and_ in their terming and include all intended sites in the model.  Representing combinations of intended sites as a conjunction (_and_ in the description) will facilitate searching by end users. The concepts are logically modeled as conjunction.
 
-Pharmaceutical dose forms with two or more administration methods is a less common requirement, thus requests for this type of dose form are reviewed on a case by case basis.
+Pharmaceutical dose forms with two or more administration methods is a less common requirement; thus, requests for this type of dose form are reviewed on a case by case basis.
 
 ## Subpages
 
